@@ -4,23 +4,23 @@ db schema:
 Tables:
 
 User
-* id
-* username
-* password
+* id (INTEGER, primary key, not null, auto increment)
+* username (STRING )
+* password (STRING )
 
 Post
-* id
-* title
-* poster_username
-* post_content
+* id (INTEGER, primary key, not null, auto increment)
+* title (STRING )
+* post_content (STRING )
+* poster_username (foreign key)
 * creation_date
 
 Comment
-* id
-* commentor_username
-* comment_content
-* post_id
+* id (INTEGER, primary key, not null, auto increment)
+* comment_content (STRING )
 * creation_date
+* commentor_username (foreign key)
+* post_id (foreign key)
 
 Routes
 Comment & Post?
