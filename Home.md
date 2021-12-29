@@ -12,14 +12,14 @@ Post
 * id (INTEGER, primary key, not null, auto increment)
 * title (STRING )
 * post_content (STRING )
-* poster_username (foreign key)
+* user_id (foreign key)
 * creation_date
 
 Comment
 * id (INTEGER, primary key, not null, auto increment)
 * comment_content (STRING )
 * creation_date
-* commentor_username (foreign key)
+* user_id (foreign key)
 * post_id (foreign key)
 
 Routes
